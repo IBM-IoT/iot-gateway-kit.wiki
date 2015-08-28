@@ -1,0 +1,2 @@
+# Home of the IBM Internet of Things Smart Gateway Kit!  
+The IoT Smart Gateway kit provides an easy way to create a general purpose IoT gateway. The software stack consists of both IBM proprietary software (IBM Informix) and open source software and associated libraries.
